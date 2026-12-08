@@ -66,21 +66,63 @@ engineer by training (B.S., M.S., Ph.D. — Erciyes University).
 
 ## 📂 Research code
 
-<p align="center">
-  <a href="https://github.com/karakasmf/alzheimer-classification-reve"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=alzheimer-classification-reve&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="alzheimer-classification-reve" width="49%"/></a>
-  <a href="https://github.com/karakasmf/learnable-iir-topographic-eeg"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=learnable-iir-topographic-eeg&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="learnable-iir-topographic-eeg" width="49%"/></a>
-  <a href="https://github.com/karakasmf/eeg-dementia-pso-subband-matlab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=eeg-dementia-pso-subband-matlab&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="eeg-dementia-pso-subband-matlab" width="49%"/></a>
-  <a href="https://github.com/karakasmf/periapical-lesion-yolo26"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=periapical-lesion-yolo26&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="periapical-lesion-yolo26" width="49%"/></a>
-  <a href="https://github.com/karakasmf/metaheuristic-fir-filter-design"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=metaheuristic-fir-filter-design&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="metaheuristic-fir-filter-design" width="49%"/></a>
-  <a href="https://github.com/karakasmf/cgo-qmf-filter-bank"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=cgo-qmf-filter-bank&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="cgo-qmf-filter-bank" width="49%"/></a>
-</p>
+Code accompanying my publications: source code only, each repository cites its article.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/alzheimer-classification-reve"><b>alzheimer-classification-reve</b></a><br/>
+      <sub>Alzheimer's disease and FTD classification from EEG with an EEG foundation model and channel-to-channel attention</sub><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/learnable-iir-topographic-eeg"><b>learnable-iir-topographic-eeg</b></a><br/>
+      <sub>Learnable IIR filter bank with topographic EEG representations for dementia classification</sub><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/eeg-dementia-pso-subband-matlab"><b>eeg-dementia-pso-subband-matlab</b></a><br/>
+      <sub>PSO-optimized EEG sub-bands and sub-band decomposition for dementia classification</sub><br/>
+      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/periapical-lesion-yolo26"><b>periapical-lesion-yolo26</b></a><br/>
+      <sub>Periapical lesion detection on panoramic radiographs with YOLO models</sub><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/metaheuristic-fir-filter-design"><b>metaheuristic-fir-filter-design</b></a><br/>
+      <sub>Low-order FIR filter design with nine metaheuristic algorithms, ECG denoising</sub><br/>
+      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/cgo-qmf-filter-bank"><b>cgo-qmf-filter-bank</b></a><br/>
+      <sub>Quadrature filter bank design with Chaos Game Optimization</sub><br/>
+      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Side projects
 
-<p align="center">
-  <a href="https://github.com/karakasmf/ev-charge-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=ev-charge-tracker&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="ev-charge-tracker" width="49%"/></a>
-  <a href="https://github.com/karakasmf/spectrum-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=karakasmf&repo=spectrum-lab&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="spectrum-lab" width="49%"/></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/ev-charge-tracker"><b>ev-charge-tracker</b></a><br/>
+      <sub>Offline Android app for logging EV charging sessions, cost and consumption</sub><br/>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/karakasmf/spectrum-lab"><b>spectrum-lab</b></a><br/>
+      <sub>Interactive color-harmony picker</sub><br/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+    </td>
+  </tr>
+</table>
 
 ## 🧰 Tools & technologies
 
@@ -88,13 +130,6 @@ engineer by training (B.S., M.S., Ph.D. — Erciyes University).
   <img src="https://skillicons.dev/icons?i=matlab,py,pytorch,sklearn,r,latex,git,github,vscode&perline=9" alt="Research tools"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,tailwind,arduino,raspberrypi,linux&perline=8" alt="Other tools"/>
-</p>
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=karakasmf&show_icons=true&hide_border=true&count_private=false&title_color=0A66C2&icon_color=0A66C2" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karakasmf&layout=compact&hide_border=true&title_color=0A66C2" alt="Top languages" height="165"/>
 </p>
 
 ---
